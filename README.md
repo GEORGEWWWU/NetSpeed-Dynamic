@@ -29,11 +29,11 @@
 
 **但这不意味着即将停止维护！** 而是主要转向修复和稳定功能为主，感谢各位对此项目的持续关注，我们新家见。
 
-👉 NPS v1.8.0 主要新增消息提示音（独立音量通道）、显示内容列表的勾选与排序、岛体位置自定义与完全隐藏；把自动隐藏重构为三种可自由组合的模式，并重构媒体模块与插件顺序逻辑；修复通知轮询静默故障、歌词中文乱码与多处资源泄漏，内存占用与设置窗口材质同步优化。下载地址：[https://github.com/GEORGEWWWU/NotchPeninsula/releases/latest](https://github.com/GEORGEWWWU/NotchPeninsula/releases/latest)
+**第二代灵动岛（NPS）：** [https://github.com/GEORGEWWWU/NotchPeninsula](https://github.com/GEORGEWWWU/NotchPeninsula)
 
-<img width="1920" height="200" alt="NotchPeninsula 封面 1 3 0 效果" src="https://github.com/user-attachments/assets/7001e584-d65f-494f-9405-e3be216afb53" />
+**第三代灵动岛（Wacisland）：** [https://github.com/GEORGEWWWU/Wacisland](https://github.com/GEORGEWWWU/Wacisland)
 
- > 新项目内存占用下降 88%，实测仅有 30Mb 上下浮动，且性能更优，体验上更加流畅。
+🙌 第三代灵动岛 Wacisland 延续了 **极致性能、极低内存占用** 的核心理念，彻底告别 WebView 内存膨胀与 CPU 软件渲染卡顿，进入全新桌面灵动岛时代。
 
 ---
 
